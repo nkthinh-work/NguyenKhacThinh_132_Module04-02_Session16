@@ -1,0 +1,24 @@
+# bai-4
+
+Thêm app_name=order-service và env=production vào mọi JSON event.
+
+## Chạy
+Java 17, Maven 3.9+.
+
+```sh
+mvn test
+mvn spring-boot:run -Dspring-boot.run.profiles=prod
+```
+
+Terminal khác:
+
+```sh
+curl -i http://localhost:8080/hello
+curl -i http://localhost:8080/test-log
+```
+
+/test-log cố tình trả HTTP 500. Để chạy dev, thay prod bằng dev. Dừng project trước khi chạy project khác (cùng port 8080).
+
+## Kiểm chứng
+Kiểm tra mỗi JSON có hai field metadata yêu cầu.
+

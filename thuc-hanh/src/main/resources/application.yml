@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: order-service
+  profiles:
+    active: prod
+  main:
+    banner-mode: "off"
+  output:
+    ansi:
+      enabled: always
